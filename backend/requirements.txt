@@ -1,0 +1,20 @@
+# --- Core Web Server ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.12
+
+# --- AI & Agent Logic (Modern Versions) ---
+langchain>=0.3.0
+langgraph>=0.2.0
+langchain-groq>=0.2.0
+langchain-community>=0.3.0
+
+# --- Integration & Tools ---
+google-api-python-client>=2.150.0
+google-auth-oauthlib>=1.2.1
+notion-client>=2.2.1
+pydantic-settings>=2.5.0
+
+# --- Utilities ---
+python-dotenv>=1.0.1
+httpx>=0.27.0
